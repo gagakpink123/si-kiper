@@ -1,0 +1,184 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: #bae6fd;
+    color: #0f172a;
+    touch-action: none;
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+  }
+
+  button {
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+    touch-action: manipulation;
+  }
+}
+
+.font-display {
+  font-family: "Fredoka", "Plus Jakarta Sans", sans-serif;
+}
+
+.font-mono-tabular {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes kawaiiPopIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.62) translateY(14px);
+  }
+  56% {
+    opacity: 1;
+    transform: scale(1.06) translateY(-3px);
+  }
+  80% {
+    opacity: 1;
+    transform: scale(0.985) translateY(1px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes kawaiiMenuPopIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.76) translateY(18px);
+  }
+  52% {
+    opacity: 1;
+    transform: scale(1.045) translateY(-4px);
+  }
+  78% {
+    opacity: 1;
+    transform: scale(0.985) translateY(1px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes kawaiiMenuPopOut {
+  0% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+  30% {
+    opacity: 1;
+    transform: scale(1.038) translateY(-3px);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.76) translateY(16px);
+  }
+}
+
+@keyframes kawaiiBackdropIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes kawaiiBackdropOut {
+  0% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes kawaiiCalloutPopIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.42) translateY(10px);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.11) translateY(-4px);
+  }
+  76% {
+    opacity: 1;
+    transform: scale(0.96) translateY(1px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes kawaiiCalloutPopOut {
+  0% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+  30% {
+    opacity: 1;
+    transform: scale(1.07) translateY(-3px);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.45) translateY(10px);
+  }
+}
+
+.animate-kawaii-pop-in {
+  animation: kawaiiPopIn 320ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-menu-pop-in {
+  animation: kawaiiMenuPopIn 360ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-menu-pop-out {
+  animation: kawaiiMenuPopOut 230ms cubic-bezier(0.4, 0, 0.2, 1) both;
+}
+
+.animate-backdrop-in {
+  animation: kawaiiBackdropIn 220ms ease-out both;
+}
+
+.animate-backdrop-out {
+  animation: kawaiiBackdropOut 230ms ease-in both;
+}
+
+.animate-callout-pop-in {
+  animation: kawaiiCalloutPopIn 340ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-callout-pop-out {
+  animation: kawaiiCalloutPopOut 220ms cubic-bezier(0.4, 0, 0.2, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-kawaii-pop-in,
+  .animate-menu-pop-in,
+  .animate-menu-pop-out,
+  .animate-backdrop-in,
+  .animate-backdrop-out,
+  .animate-callout-pop-in,
+  .animate-callout-pop-out {
+    animation: none;
+  }
+}
+
+

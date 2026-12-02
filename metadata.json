@@ -1,0 +1,8 @@
+{
+  "name": "Remix Wayang Rigging Studio",
+  "description": "Interactive 3D paper puppet app featuring physics-based rigging and assembly tools for authentic paper-cutout character animation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
